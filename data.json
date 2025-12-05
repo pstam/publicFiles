@@ -10,7 +10,30 @@
     { "id": 8, "name": "Διόδια Μακρυχωρίου", "latitude": 39.8045, "longitude": 22.5027 },
     { "id": 9, "name": "Διόδια Λεπτοκαρυάς", "latitude": 40.0359, "longitude": 22.5699 },
     { "id": 10, "name": "Διόδια Κλειδίου", "latitude": 40.5222, "longitude": 22.5728 },
-    { "id": 11, "name": "Διόδια Μαλγάρων", "latitude": 40.6025, "longitude": 22.6982 }
+    { "id": 11, "name": "Διόδια Μαλγάρων", "latitude": 40.6025, "longitude": 22.6982 },
+
+    { "id": 12, "name": "Διόδια Ρίου", "latitude": 38.2951, "longitude": 21.7930 },
+    { "id": 13, "name": "Διόδια Ελευσίνας", "latitude": 38.0609, "longitude": 23.5671 },
+    { "id": 14, "name": "Διόδια Κιάτου", "latitude": 38.0143, "longitude": 22.7426 },
+    { "id": 15, "name": "Διόδια Ζευγολατιού", "latitude": 37.9190, "longitude": 22.7080 },
+
+    { "id": 16, "name": "Διόδια Καλαμάτας", "latitude": 37.0504, "longitude": 22.0680 },
+    { "id": 17, "name": "Διόδια Νεστάνης", "latitude": 37.5684, "longitude": 22.4564 },
+    { "id": 18, "name": "Διόδια Σπαθοβουνίου", "latitude": 37.8279, "longitude": 22.7223 },
+
+    { "id": 19, "name": "Διόδια Αγγελοκάστρου (Ιόνια Οδός)", "latitude": 38.6223, "longitude": 21.3458 },
+    { "id": 20, "name": "Διόδια Μενιδίου", "latitude": 39.2833, "longitude": 21.0938 },
+    { "id": 21, "name": "Διόδια Τερόβου", "latitude": 39.5795, "longitude": 21.0060 },
+    { "id": 22, "name": "Διόδια Παμβώτιδας", "latitude": 39.6833, "longitude": 20.9093 },
+
+    { "id": 23, "name": "Διόδια Πολύμυλου (Εγνατία)", "latitude": 40.2896, "longitude": 21.8598 },
+    { "id": 24, "name": "Διόδια Μαλακάσας", "latitude": 38.2536, "longitude": 23.7956 },
+    { "id": 25, "name": "Διόδια Ανάληψης (Εγνατία)", "latitude": 40.7773, "longitude": 22.2712 },
+    { "id": 26, "name": "Διόδια Ασπροβάλτας", "latitude": 40.6732, "longitude": 23.7267 },
+    { "id": 27, "name": "Διόδια Ιεροπηγής", "latitude": 40.4547, "longitude": 21.1715 },
+
+    { "id": 28, "name": "Διόδια Τρικάλων (Κεντρική Οδός / Ε65)", "latitude": 39.6153, "longitude": 21.7289 },
+    { "id": 29, "name": "Διόδια Ξυνιάδας (Ε65)", "latitude": 39.0616, "longitude": 22.2634 }
   ],
   "cameras": [
     { "id": 1, "latitude": 40.46373, "longitude": 21.31794, "speed_limit": 0, "info": "Αμπελόκηποι 1" },
@@ -336,3 +359,4 @@
     { "id": 321, "latitude": 38.92902, "longitude": 22.2583, "speed_limit": 0, "info": "Ζηλευτό 2" }
   ]
 }
+
